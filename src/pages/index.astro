@@ -53,7 +53,11 @@ const portfolio = {
     {
       portfolio.projects.map((project) => (
         <TerminalLine>
-          <a href={project.url} class="project-link">
+          <a
+            href={project.url}
+            class="project-link"
+            rel={project.url.startsWith("http") ? "noopener noreferrer" : undefined}
+          >
             {project.name}
           </a>
         </TerminalLine>
@@ -70,7 +74,13 @@ const portfolio = {
   </section>
 
   <nav class="socials">
-    {portfolio.socials.map((social) => <a href={social.url}>{social.name}</a>)}
+    {
+      portfolio.socials.map((social) => (
+        <a href={social.url} rel="noopener noreferrer">
+          {social.name}
+        </a>
+      ))
+    }
   </nav>
 
   <TerminalLine isBlinkingCursor={true} />
