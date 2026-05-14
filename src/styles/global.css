@@ -131,10 +131,6 @@ body {
 }
 
 /* Typography styles */
-.font-sans {
-  font-family: var(--font-sans);
-}
-
 .text-primary {
   color: var(--primary);
   text-shadow:
@@ -174,17 +170,6 @@ body {
   opacity: 0.5;
   contain: strict;
 }
-
-.bg-fade {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 15;
-  background:
-    linear-gradient(to bottom, var(--bg-color) 0%, transparent 15vh),
-    linear-gradient(to top, var(--bg-color) 0%, transparent 15vh);
-}
-
 
 html[data-theme="dark"] .scanlines,
 html:has(#state-theme-dark:checked) .scanlines {
@@ -275,10 +260,6 @@ html:has(#state-theme-dark:checked) .grid-pixel:hover {
     calc(var(--grid-size) * -1) 0 0 0 rgba(125, 44, 255, 0.1),
     0 var(--grid-size) 0 0 rgba(125, 44, 255, 0.1),
     0 calc(var(--grid-size) * -1) 0 0 rgba(125, 44, 255, 0.1);
-}
-
-.mouse-glow {
-  display: none;
 }
 
 html[data-theme="dark"] .grid-bg,
